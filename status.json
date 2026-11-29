@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29T00:03:42.619029+00:00",
+  "updated": "2026-11-29T07:30:17.521940+00:00",
   "feeds": [
     {
       "last_success": "2026-11-29T00:03:42.619029+00:00",
       "last_new": "2026-11-29T00:03:42.619029+00:00",
-      "last_attempt": "2026-11-29T00:03:42.619029+00:00",
-      "error": null,
+      "last_attempt": "2026-11-29T07:30:17.521940+00:00",
+      "error": "ValueError: Empty response body",
       "body_collection": {
         "ready": 998,
         "pending": 0,
@@ -13,9 +13,9 @@
         "attempted": 10
       },
       "published_count": 998,
-      "consecutive_failures": 0,
-      "first_failure": null,
-      "alert_required": false,
+      "consecutive_failures": 1,
+      "first_failure": "2026-11-29T07:30:17.521940+00:00",
+      "alert_required": true,
       "oldest_pending_seconds": 0,
       "id": "dcbest",
       "name": "실시간 베스트",
@@ -24,9 +24,9 @@
       "available": true
     },
     {
-      "last_success": "2026-11-29T00:03:42.619029+00:00",
-      "last_new": "2026-11-29T00:03:42.619029+00:00",
-      "last_attempt": "2026-11-29T00:03:42.619029+00:00",
+      "last_success": "2026-11-29T07:30:17.521940+00:00",
+      "last_new": "2026-11-29T07:30:17.521940+00:00",
+      "last_attempt": "2026-11-29T07:30:17.521940+00:00",
       "error": null,
       "published_count": 1000,
       "consecutive_failures": 0,
@@ -40,9 +40,9 @@
       "available": true
     },
     {
-      "last_success": "2026-11-29T00:03:42.619029+00:00",
+      "last_success": "2026-11-29T07:30:17.521940+00:00",
       "last_new": "2026-09-28T11:43:44.881512+00:00",
-      "last_attempt": "2026-11-29T00:03:42.619029+00:00",
+      "last_attempt": "2026-11-29T07:30:17.521940+00:00",
       "error": null,
       "published_count": 15,
       "consecutive_failures": 0,
@@ -58,8 +58,8 @@
     {
       "last_success": "2026-11-29T00:03:42.619029+00:00",
       "last_new": "2026-11-29T00:03:42.619029+00:00",
-      "last_attempt": "2026-11-29T00:03:42.619029+00:00",
-      "error": null,
+      "last_attempt": "2026-11-29T07:30:17.521940+00:00",
+      "error": "ValueError: Empty response body",
       "body_collection": {
         "ready": 557,
         "pending": 0,
@@ -67,9 +67,9 @@
         "attempted": 1
       },
       "published_count": 950,
-      "consecutive_failures": 0,
-      "first_failure": null,
-      "alert_required": false,
+      "consecutive_failures": 1,
+      "first_failure": "2026-11-29T07:30:17.521940+00:00",
+      "alert_required": true,
       "oldest_pending_seconds": 0,
       "id": "ai-utilize",
       "name": "AI 활용 추천글",
@@ -80,8 +80,8 @@
     {
       "last_success": "2026-11-29T00:03:42.619029+00:00",
       "last_new": "2026-11-29T00:03:42.619029+00:00",
-      "last_attempt": "2026-11-29T00:03:42.619029+00:00",
-      "error": null,
+      "last_attempt": "2026-11-29T07:30:17.521940+00:00",
+      "error": "ValueError: Empty response body",
       "body_collection": {
         "ready": 990,
         "pending": 0,
@@ -89,9 +89,9 @@
         "attempted": 2
       },
       "published_count": 990,
-      "consecutive_failures": 0,
-      "first_failure": null,
-      "alert_required": false,
+      "consecutive_failures": 1,
+      "first_failure": "2026-11-29T07:30:17.521940+00:00",
+      "alert_required": true,
       "oldest_pending_seconds": 0,
       "id": "thesingularity",
       "name": "특이점이 온다 추천글",
@@ -102,8 +102,8 @@
     {
       "last_success": "2026-11-29T00:03:42.619029+00:00",
       "last_new": "2026-11-29T00:03:42.619029+00:00",
-      "last_attempt": "2026-11-29T00:03:42.619029+00:00",
-      "error": null,
+      "last_attempt": "2026-11-29T07:30:17.521940+00:00",
+      "error": "ValueError: Empty response body",
       "body_collection": {
         "ready": 633,
         "pending": 0,
@@ -111,9 +111,9 @@
         "attempted": 2
       },
       "published_count": 968,
-      "consecutive_failures": 0,
-      "first_failure": null,
-      "alert_required": false,
+      "consecutive_failures": 1,
+      "first_failure": "2026-11-29T07:30:17.521940+00:00",
+      "alert_required": true,
       "oldest_pending_seconds": 0,
       "id": "cartoon",
       "name": "카툰·연재 추천글",
@@ -124,8 +124,8 @@
     {
       "last_success": "2026-11-29T00:03:42.619029+00:00",
       "last_new": "2026-11-29T00:03:42.619029+00:00",
-      "last_attempt": "2026-11-29T00:03:42.619029+00:00",
-      "error": null,
+      "last_attempt": "2026-11-29T07:30:17.521940+00:00",
+      "error": "ValueError: Empty response body",
       "body_collection": {
         "ready": 994,
         "pending": 0,
@@ -133,9 +133,9 @@
         "attempted": 4
       },
       "published_count": 994,
-      "consecutive_failures": 0,
-      "first_failure": null,
-      "alert_required": false,
+      "consecutive_failures": 1,
+      "first_failure": "2026-11-29T07:30:17.521940+00:00",
+      "alert_required": true,
       "oldest_pending_seconds": 0,
       "id": "comic-new6",
       "name": "만화 갤러리 추천글",
