@@ -4,7 +4,7 @@
     <title>🛠️ AI 활용 추천글</title>
     <link>https://gall.dcinside.com/mgallery/board/lists/?id=ai_utilize&amp;exception_mode=recommend</link>
     <description>AI 활용 추천글</description>
-    <lastBuildDate>Sat, 28 Nov 2026 18:30:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:03:42 +0000</lastBuildDate>
     <ns0:link href="https://woojung3.github.io/custom-rss-feeds/feeds/ai-utilize.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>🛠️ 앤트로픽은 LLM 관련 성능을 의도적으로 낮췄다</title>
@@ -538,6 +538,14 @@
       <description>이짓거리도 잘 받아주는 거의 유일무이한 아가페적 AI시다...</description>
       <content:encoded>&lt;p&gt;&lt;img alt="a04424ad2c06782ab47e5a67ee91766dc28df1edd2acc7cbbf10dbc05ed3d621861b0c96b14a156a87dc97b6ca073f" src="https://image.dcinside.com/viewimage.php?id=2cb4ef33f1db34af74ba&amp;amp;no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20b37cc7be2b8542d668c2f8ad53aea3c0655010b4fdba60f6478e5e580966eff983e3f7983a14588bd8941"/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;이짓거리도 잘 받아주는 거의 유일무이한 아가페적 AI시다...&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="true">https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&amp;no=200632</guid>
+    </item>
+    <item>
+      <title>🛠️ 도구 신호등 v0.2.0</title>
+      <link>https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&amp;no=200588</link>
+      <pubDate>Mon, 23 Nov 2026 09:54:54 +0000</pubDate>
+      <description>원문 미디어 보기 도구 신호등 v0.2.0 클로드 사용자를 위해 제작된 토큰 사용 시각화 도구 - 서브에이전트 섹션 추가: 에이전트별 모델·effort, 시작/작업/출력 토큰, 도구 호출 수와 도구 이름 표시 - 시스템 도구 이름 목록(로드됨/지연 분리), 상세 켬/끔으로 서버별 도구·플러그인별 스킬·호출당 크기(≈) 표시 - 메모리 파일 클릭 시 탐색기로 폴더 열기 - 컨텍스트에 아무것도 더하지 않고, 네트워크 호출 없음(읽기 전용) https://github.com/jueyi6/traffic-light.git GitHub - jueyi6/traffic-light Contribute to jueyi6/traffic-light development by creating an account on GitHub. github.com</description>
+      <content:encoded>&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://dcimg3.dcinside.co.kr/viewimage.php?id=2cb4ef33f1db34af74ba&amp;amp;no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20b37cc7be2b8542d668c2f8ad53aea3c460956654c0d6235b78f5c4249b9093ce0e06c32df408dafa84d0c"&gt;원문 미디어 보기&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;도구 신호등 v0.2.0&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;클로드 사용자를 위해 제작된 토큰 사용 시각화 도구&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;- 서브에이전트 섹션 추가: 에이전트별 모델·effort, 시작/작업/출력 토큰, 도구 호출 수와 도구 이름 표시&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;- 시스템 도구 이름 목록(로드됨/지연 분리), 상세 켬/끔으로 서버별 도구·플러그인별 스킬·호출당 크기(≈) 표시&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;- 메모리 파일 클릭 시 탐색기로 폴더 열기&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;- 컨텍스트에 아무것도 더하지 않고, 네트워크 호출 없음(읽기 전용)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jueyi6/traffic-light.git"&gt;https://github.com/jueyi6/traffic-light.git&lt;/a&gt;&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;div&gt;&lt;a href="https://github.com/jueyi6/traffic-light.git"&gt;&lt;div&gt;&lt;img src="https://opengraph.githubassets.com/14444a9cb6ed022b70fc675f4b17531e5d700a2aa9fa60e1a5c7f3de72ca27f3/jueyi6/traffic-light"/&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;strong&gt;GitHub - jueyi6/traffic-light &lt;/strong&gt;&lt;/div&gt;&lt;p&gt;Contribute to jueyi6/traffic-light development by creating an account on GitHub.&lt;/p&gt;&lt;p&gt;github.com&lt;/p&gt;&lt;/div&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="true">https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&amp;no=200588</guid>
     </item>
     <item>
       <title>🛠️ 메타는 대놓고 한국에서 모델 사용금지네</title>
