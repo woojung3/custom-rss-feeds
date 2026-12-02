@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-01T06:11:01.403036+00:00",
+  "updated": "2026-12-02T02:36:42.215168+00:00",
   "feeds": [
     {
-      "last_success": "2026-12-01T06:11:01.403036+00:00",
-      "last_new": "2026-12-01T06:11:01.403036+00:00",
-      "last_attempt": "2026-12-01T06:11:01.403036+00:00",
+      "last_success": "2026-12-02T02:36:42.215168+00:00",
+      "last_new": "2026-12-02T02:36:42.215168+00:00",
+      "last_attempt": "2026-12-02T02:36:42.215168+00:00",
       "error": null,
       "body_collection": {
         "ready": 999,
         "pending": 0,
         "failed": 1,
-        "attempted": 48
+        "attempted": 57
       },
       "published_count": 999,
       "consecutive_failures": 0,
@@ -24,9 +24,9 @@
       "available": true
     },
     {
-      "last_success": "2026-12-01T06:11:01.403036+00:00",
-      "last_new": "2026-12-01T06:11:01.403036+00:00",
-      "last_attempt": "2026-12-01T06:11:01.403036+00:00",
+      "last_success": "2026-12-02T02:36:42.215168+00:00",
+      "last_new": "2026-12-02T02:36:42.215168+00:00",
+      "last_attempt": "2026-12-02T02:36:42.215168+00:00",
       "error": null,
       "published_count": 1000,
       "consecutive_failures": 0,
@@ -40,9 +40,9 @@
       "available": true
     },
     {
-      "last_success": "2026-12-01T06:11:01.403036+00:00",
+      "last_success": "2026-12-02T02:36:42.215168+00:00",
       "last_new": "2026-09-28T11:43:44.881512+00:00",
-      "last_attempt": "2026-12-01T06:11:01.403036+00:00",
+      "last_attempt": "2026-12-02T02:36:42.215168+00:00",
       "error": null,
       "published_count": 15,
       "consecutive_failures": 0,
@@ -56,17 +56,17 @@
       "available": true
     },
     {
-      "last_success": "2026-12-01T06:11:01.403036+00:00",
-      "last_new": "2026-12-01T06:11:01.403036+00:00",
-      "last_attempt": "2026-12-01T06:11:01.403036+00:00",
+      "last_success": "2026-12-02T02:36:42.215168+00:00",
+      "last_new": "2026-12-02T02:36:42.215168+00:00",
+      "last_attempt": "2026-12-02T02:36:42.215168+00:00",
       "error": null,
       "body_collection": {
-        "ready": 572,
+        "ready": 577,
         "pending": 0,
         "failed": 2,
-        "attempted": 1
+        "attempted": 5
       },
-      "published_count": 965,
+      "published_count": 970,
       "consecutive_failures": 0,
       "first_failure": null,
       "alert_required": false,
@@ -74,19 +74,19 @@
       "id": "ai-utilize",
       "name": "AI 활용 추천글",
       "emoji": "🛠️",
-      "count": 967,
+      "count": 972,
       "available": true
     },
     {
-      "last_success": "2026-12-01T06:11:01.403036+00:00",
-      "last_new": "2026-12-01T06:11:01.403036+00:00",
-      "last_attempt": "2026-12-01T06:11:01.403036+00:00",
+      "last_success": "2026-12-02T02:36:42.215168+00:00",
+      "last_new": "2026-12-02T02:36:42.215168+00:00",
+      "last_attempt": "2026-12-02T02:36:42.215168+00:00",
       "error": null,
       "body_collection": {
         "ready": 994,
         "pending": 0,
         "failed": 6,
-        "attempted": 41
+        "attempted": 53
       },
       "published_count": 994,
       "consecutive_failures": 0,
@@ -100,17 +100,17 @@
       "available": true
     },
     {
-      "last_success": "2026-12-01T06:11:01.403036+00:00",
-      "last_new": "2026-12-01T06:11:01.403036+00:00",
-      "last_attempt": "2026-12-01T06:11:01.403036+00:00",
+      "last_success": "2026-12-02T02:36:42.215168+00:00",
+      "last_new": "2026-12-02T02:36:42.215168+00:00",
+      "last_attempt": "2026-12-02T02:36:42.215168+00:00",
       "error": null,
       "body_collection": {
-        "ready": 664,
+        "ready": 677,
         "pending": 0,
         "failed": 0,
-        "attempted": 7
+        "attempted": 13
       },
-      "published_count": 999,
+      "published_count": 1000,
       "consecutive_failures": 0,
       "first_failure": null,
       "alert_required": false,
@@ -118,19 +118,19 @@
       "id": "cartoon",
       "name": "카툰·연재 추천글",
       "emoji": "🎨",
-      "count": 999,
+      "count": 1000,
       "available": true
     },
     {
-      "last_success": "2026-12-01T06:11:01.403036+00:00",
-      "last_new": "2026-12-01T06:11:01.403036+00:00",
-      "last_attempt": "2026-12-01T06:11:01.403036+00:00",
+      "last_success": "2026-12-02T02:36:42.215168+00:00",
+      "last_new": "2026-12-02T02:36:42.215168+00:00",
+      "last_attempt": "2026-12-02T02:36:42.215168+00:00",
       "error": null,
       "body_collection": {
         "ready": 994,
         "pending": 0,
         "failed": 6,
-        "attempted": 7
+        "attempted": 35
       },
       "published_count": 994,
       "consecutive_failures": 0,
