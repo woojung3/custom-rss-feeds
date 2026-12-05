@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-05T11:59:46.963057+00:00",
+  "updated": "2026-12-05T20:32:04.742933+00:00",
   "feeds": [
     {
-      "last_success": "2026-12-05T11:59:46.963057+00:00",
-      "last_new": "2026-12-05T11:59:46.963057+00:00",
-      "last_attempt": "2026-12-05T11:59:46.963057+00:00",
+      "last_success": "2026-12-05T20:32:04.742933+00:00",
+      "last_new": "2026-12-05T20:32:04.742933+00:00",
+      "last_attempt": "2026-12-05T20:32:04.742933+00:00",
       "error": null,
       "body_collection": {
-        "ready": 962,
-        "pending": 1,
+        "ready": 963,
+        "pending": 0,
         "failed": 37,
-        "attempted": 75
+        "attempted": 77
       },
-      "published_count": 962,
+      "published_count": 963,
       "consecutive_failures": 0,
       "first_failure": null,
       "alert_required": false,
-      "oldest_pending_seconds": 322,
+      "oldest_pending_seconds": 0,
       "id": "dcbest",
       "name": "실시간 베스트",
       "emoji": "🔥",
@@ -24,9 +24,9 @@
       "available": true
     },
     {
-      "last_success": "2026-12-05T11:59:46.963057+00:00",
-      "last_new": "2026-12-05T11:59:46.963057+00:00",
-      "last_attempt": "2026-12-05T11:59:46.963057+00:00",
+      "last_success": "2026-12-05T20:32:04.742933+00:00",
+      "last_new": "2026-12-05T20:32:04.742933+00:00",
+      "last_attempt": "2026-12-05T20:32:04.742933+00:00",
       "error": null,
       "published_count": 1000,
       "consecutive_failures": 0,
@@ -40,9 +40,9 @@
       "available": true
     },
     {
-      "last_success": "2026-12-05T11:59:46.963057+00:00",
+      "last_success": "2026-12-05T20:32:04.742933+00:00",
       "last_new": "2026-09-28T11:43:44.881512+00:00",
-      "last_attempt": "2026-12-05T11:59:46.963057+00:00",
+      "last_attempt": "2026-12-05T20:32:04.742933+00:00",
       "error": null,
       "published_count": 15,
       "consecutive_failures": 0,
@@ -56,15 +56,15 @@
       "available": true
     },
     {
-      "last_success": "2026-12-05T11:59:46.963057+00:00",
+      "last_success": "2026-12-05T20:32:04.742933+00:00",
       "last_new": "2026-12-05T11:59:46.963057+00:00",
-      "last_attempt": "2026-12-05T11:59:46.963057+00:00",
+      "last_attempt": "2026-12-05T20:32:04.742933+00:00",
       "error": null,
       "body_collection": {
         "ready": 612,
         "pending": 0,
         "failed": 2,
-        "attempted": 2
+        "attempted": 0
       },
       "published_count": 998,
       "consecutive_failures": 0,
@@ -78,17 +78,17 @@
       "available": true
     },
     {
-      "last_success": "2026-12-05T11:59:46.963057+00:00",
-      "last_new": "2026-12-05T11:59:46.963057+00:00",
-      "last_attempt": "2026-12-05T11:59:46.963057+00:00",
+      "last_success": "2026-12-05T20:32:04.742933+00:00",
+      "last_new": "2026-12-05T20:32:04.742933+00:00",
+      "last_attempt": "2026-12-05T20:32:04.742933+00:00",
       "error": null,
       "body_collection": {
-        "ready": 995,
+        "ready": 996,
         "pending": 0,
-        "failed": 5,
-        "attempted": 31
+        "failed": 4,
+        "attempted": 19
       },
-      "published_count": 995,
+      "published_count": 996,
       "consecutive_failures": 0,
       "first_failure": null,
       "alert_required": false,
@@ -100,15 +100,15 @@
       "available": true
     },
     {
-      "last_success": "2026-12-05T11:59:46.963057+00:00",
-      "last_new": "2026-12-05T11:59:46.963057+00:00",
-      "last_attempt": "2026-12-05T11:59:46.963057+00:00",
+      "last_success": "2026-12-05T20:32:04.742933+00:00",
+      "last_new": "2026-12-05T20:32:04.742933+00:00",
+      "last_attempt": "2026-12-05T20:32:04.742933+00:00",
       "error": null,
       "body_collection": {
-        "ready": 729,
+        "ready": 739,
         "pending": 0,
         "failed": 0,
-        "attempted": 9
+        "attempted": 10
       },
       "published_count": 1000,
       "consecutive_failures": 0,
@@ -122,17 +122,17 @@
       "available": true
     },
     {
-      "last_success": "2026-12-05T11:59:46.963057+00:00",
-      "last_new": "2026-12-05T11:59:46.963057+00:00",
-      "last_attempt": "2026-12-05T11:59:46.963057+00:00",
+      "last_success": "2026-12-05T20:32:04.742933+00:00",
+      "last_new": "2026-12-05T20:32:04.742933+00:00",
+      "last_attempt": "2026-12-05T20:32:04.742933+00:00",
       "error": null,
       "body_collection": {
-        "ready": 994,
+        "ready": 995,
         "pending": 0,
-        "failed": 6,
-        "attempted": 13
+        "failed": 5,
+        "attempted": 9
       },
-      "published_count": 994,
+      "published_count": 995,
       "consecutive_failures": 0,
       "first_failure": null,
       "alert_required": false,
