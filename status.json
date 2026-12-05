@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-04T21:40:27.502215+00:00",
+  "updated": "2026-12-05T03:07:56.600199+00:00",
   "feeds": [
     {
-      "last_success": "2026-12-04T21:40:27.502215+00:00",
-      "last_new": "2026-12-04T21:40:27.502215+00:00",
-      "last_attempt": "2026-12-04T21:40:27.502215+00:00",
+      "last_success": "2026-12-05T03:07:56.600199+00:00",
+      "last_new": "2026-12-05T03:07:56.600199+00:00",
+      "last_attempt": "2026-12-05T03:07:56.600199+00:00",
       "error": null,
       "body_collection": {
-        "ready": 924,
-        "pending": 49,
-        "failed": 27,
-        "attempted": 100
+        "ready": 963,
+        "pending": 0,
+        "failed": 37,
+        "attempted": 77
       },
-      "published_count": 924,
+      "published_count": 963,
       "consecutive_failures": 0,
       "first_failure": null,
       "alert_required": false,
-      "oldest_pending_seconds": 308,
+      "oldest_pending_seconds": 0,
       "id": "dcbest",
       "name": "실시간 베스트",
       "emoji": "🔥",
@@ -24,9 +24,9 @@
       "available": true
     },
     {
-      "last_success": "2026-12-04T21:40:27.502215+00:00",
-      "last_new": "2026-12-04T21:40:27.502215+00:00",
-      "last_attempt": "2026-12-04T21:40:27.502215+00:00",
+      "last_success": "2026-12-05T03:07:56.600199+00:00",
+      "last_new": "2026-12-05T03:07:56.600199+00:00",
+      "last_attempt": "2026-12-05T03:07:56.600199+00:00",
       "error": null,
       "published_count": 1000,
       "consecutive_failures": 0,
@@ -40,9 +40,9 @@
       "available": true
     },
     {
-      "last_success": "2026-12-04T21:40:27.502215+00:00",
+      "last_success": "2026-12-05T03:07:56.600199+00:00",
       "last_new": "2026-09-28T11:43:44.881512+00:00",
-      "last_attempt": "2026-12-04T21:40:27.502215+00:00",
+      "last_attempt": "2026-12-05T03:07:56.600199+00:00",
       "error": null,
       "published_count": 15,
       "consecutive_failures": 0,
@@ -56,12 +56,12 @@
       "available": true
     },
     {
-      "last_success": "2026-12-04T21:40:27.502215+00:00",
-      "last_new": "2026-12-04T21:40:27.502215+00:00",
-      "last_attempt": "2026-12-04T21:40:27.502215+00:00",
+      "last_success": "2026-12-05T03:07:56.600199+00:00",
+      "last_new": "2026-12-05T03:07:56.600199+00:00",
+      "last_attempt": "2026-12-05T03:07:56.600199+00:00",
       "error": null,
       "body_collection": {
-        "ready": 609,
+        "ready": 610,
         "pending": 0,
         "failed": 2,
         "attempted": 1
@@ -78,9 +78,9 @@
       "available": true
     },
     {
-      "last_success": "2026-12-04T21:40:27.502215+00:00",
-      "last_new": "2026-12-04T21:40:27.502215+00:00",
-      "last_attempt": "2026-12-04T21:40:27.502215+00:00",
+      "last_success": "2026-12-05T03:07:56.600199+00:00",
+      "last_new": "2026-12-05T03:07:56.600199+00:00",
+      "last_attempt": "2026-12-05T03:07:56.600199+00:00",
       "error": null,
       "body_collection": {
         "ready": 995,
@@ -100,15 +100,15 @@
       "available": true
     },
     {
-      "last_success": "2026-12-04T21:40:27.502215+00:00",
+      "last_success": "2026-12-05T03:07:56.600199+00:00",
       "last_new": "2026-12-04T21:40:27.502215+00:00",
-      "last_attempt": "2026-12-04T21:40:27.502215+00:00",
+      "last_attempt": "2026-12-05T03:07:56.600199+00:00",
       "error": null,
       "body_collection": {
         "ready": 720,
         "pending": 0,
         "failed": 0,
-        "attempted": 7
+        "attempted": 0
       },
       "published_count": 1000,
       "consecutive_failures": 0,
@@ -122,15 +122,15 @@
       "available": true
     },
     {
-      "last_success": "2026-12-04T21:40:27.502215+00:00",
-      "last_new": "2026-12-04T21:40:27.502215+00:00",
-      "last_attempt": "2026-12-04T21:40:27.502215+00:00",
+      "last_success": "2026-12-05T03:07:56.600199+00:00",
+      "last_new": "2026-12-05T03:07:56.600199+00:00",
+      "last_attempt": "2026-12-05T03:07:56.600199+00:00",
       "error": null,
       "body_collection": {
         "ready": 994,
         "pending": 0,
         "failed": 6,
-        "attempted": 12
+        "attempted": 3
       },
       "published_count": 994,
       "consecutive_failures": 0,

@@ -4,8 +4,16 @@
     <title>🛠️ AI 활용 추천글</title>
     <link>https://gall.dcinside.com/mgallery/board/lists/?id=ai_utilize&amp;exception_mode=recommend</link>
     <description>AI 활용 추천글</description>
-    <lastBuildDate>Fri, 04 Dec 2026 21:40:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:07:56 +0000</lastBuildDate>
     <ns0:link href="https://woojung3.github.io/custom-rss-feeds/feeds/ai-utilize.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>🛠️ 그러니까 네온+아스트라 조합이 좋다는게 이런거지?</title>
+      <link>https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&amp;no=222252</link>
+      <pubDate>Fri, 04 Dec 2026 22:45:00 +0000</pubDate>
+      <description />
+      <content:encoded>&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;img alt="a14834aa0f16b54bb23507659b3bfcb6321f79282c3659e83d926c21b350291f380118" src="https://image.dcinside.com/viewimage.php?id=2cb4ef33f1db34af74ba&amp;amp;no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837ce7de2c6fe1c1f53c1386aade010a53a2ff26291a8fd0e3e54690ae582ee6b1af765300a982667fff9"/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;img alt="84" src="https://image.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b65def246efb6df28dd4e36f7d0634ac3154e52f41e5279eceedeb4d9de1ef3f6deb02a52d76e8aa97cfdba26e"/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="true">https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&amp;no=222252</guid>
+    </item>
     <item>
       <title>🛠️ 젬짚 약간 그 앉은뱅이랑 장님 나오는 옛날 동화같음</title>
       <link>https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&amp;no=221978</link>
@@ -9168,13 +9176,6 @@ AgentRouter 공급자만 다음처럼 변경해:
       <pubDate>Sat, 19 Sep 2026 02:45:28 +0000</pubDate>
       <description />
       <guid isPermaLink="true">https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&amp;no=76560</guid>
-    </item>
-    <item>
-      <title>🛠️ 중국의 비밀스러운 오픈 웨이트 모델 준비중</title>
-      <link>https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&amp;no=76023</link>
-      <pubDate>Fri, 18 Sep 2026 12:56:49 +0000</pubDate>
-      <description />
-      <guid isPermaLink="true">https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&amp;no=76023</guid>
     </item>
   </channel>
 </rss>
