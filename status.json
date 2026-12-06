@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-06T01:54:44.757742+00:00",
+  "updated": "2026-12-06T10:25:38.740350+00:00",
   "feeds": [
     {
-      "last_success": "2026-12-06T01:54:44.757742+00:00",
-      "last_new": "2026-12-06T01:54:44.757742+00:00",
-      "last_attempt": "2026-12-06T01:54:44.757742+00:00",
+      "last_success": "2026-12-06T10:25:38.740350+00:00",
+      "last_new": "2026-12-06T10:25:38.740350+00:00",
+      "last_attempt": "2026-12-06T10:25:38.740350+00:00",
       "error": null,
       "body_collection": {
         "ready": 963,
         "pending": 0,
         "failed": 37,
-        "attempted": 19
+        "attempted": 67
       },
       "published_count": 963,
       "consecutive_failures": 0,
@@ -24,9 +24,9 @@
       "available": true
     },
     {
-      "last_success": "2026-12-06T01:54:44.757742+00:00",
-      "last_new": "2026-12-06T01:54:44.757742+00:00",
-      "last_attempt": "2026-12-06T01:54:44.757742+00:00",
+      "last_success": "2026-12-06T10:25:38.740350+00:00",
+      "last_new": "2026-12-06T10:25:38.740350+00:00",
+      "last_attempt": "2026-12-06T10:25:38.740350+00:00",
       "error": null,
       "published_count": 1000,
       "consecutive_failures": 0,
@@ -40,9 +40,9 @@
       "available": true
     },
     {
-      "last_success": "2026-12-06T01:54:44.757742+00:00",
+      "last_success": "2026-12-06T10:25:38.740350+00:00",
       "last_new": "2026-09-28T11:43:44.881512+00:00",
-      "last_attempt": "2026-12-06T01:54:44.757742+00:00",
+      "last_attempt": "2026-12-06T10:25:38.740350+00:00",
       "error": null,
       "published_count": 15,
       "consecutive_failures": 0,
@@ -56,12 +56,12 @@
       "available": true
     },
     {
-      "last_success": "2026-12-06T01:54:44.757742+00:00",
-      "last_new": "2026-12-06T01:54:44.757742+00:00",
-      "last_attempt": "2026-12-06T01:54:44.757742+00:00",
+      "last_success": "2026-12-06T10:25:38.740350+00:00",
+      "last_new": "2026-12-06T10:25:38.740350+00:00",
+      "last_attempt": "2026-12-06T10:25:38.740350+00:00",
       "error": null,
       "body_collection": {
-        "ready": 613,
+        "ready": 617,
         "pending": 0,
         "failed": 2,
         "attempted": 4
@@ -78,15 +78,15 @@
       "available": true
     },
     {
-      "last_success": "2026-12-06T01:54:44.757742+00:00",
-      "last_new": "2026-12-06T01:54:44.757742+00:00",
-      "last_attempt": "2026-12-06T01:54:44.757742+00:00",
+      "last_success": "2026-12-06T10:25:38.740350+00:00",
+      "last_new": "2026-12-06T10:25:38.740350+00:00",
+      "last_attempt": "2026-12-06T10:25:38.740350+00:00",
       "error": null,
       "body_collection": {
         "ready": 996,
         "pending": 0,
         "failed": 4,
-        "attempted": 9
+        "attempted": 17
       },
       "published_count": 996,
       "consecutive_failures": 0,
@@ -100,15 +100,15 @@
       "available": true
     },
     {
-      "last_success": "2026-12-06T01:54:44.757742+00:00",
-      "last_new": "2026-12-06T01:54:44.757742+00:00",
-      "last_attempt": "2026-12-06T01:54:44.757742+00:00",
+      "last_success": "2026-12-06T10:25:38.740350+00:00",
+      "last_new": "2026-12-06T10:25:38.740350+00:00",
+      "last_attempt": "2026-12-06T10:25:38.740350+00:00",
       "error": null,
       "body_collection": {
-        "ready": 742,
+        "ready": 747,
         "pending": 0,
         "failed": 0,
-        "attempted": 3
+        "attempted": 5
       },
       "published_count": 1000,
       "consecutive_failures": 0,
@@ -122,15 +122,15 @@
       "available": true
     },
     {
-      "last_success": "2026-12-06T01:54:44.757742+00:00",
-      "last_new": "2026-12-06T01:54:44.757742+00:00",
-      "last_attempt": "2026-12-06T01:54:44.757742+00:00",
+      "last_success": "2026-12-06T10:25:38.740350+00:00",
+      "last_new": "2026-12-06T10:25:38.740350+00:00",
+      "last_attempt": "2026-12-06T10:25:38.740350+00:00",
       "error": null,
       "body_collection": {
         "ready": 995,
         "pending": 0,
         "failed": 5,
-        "attempted": 3
+        "attempted": 13
       },
       "published_count": 995,
       "consecutive_failures": 0,
